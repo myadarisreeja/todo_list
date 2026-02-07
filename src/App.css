@@ -1,0 +1,144 @@
+/* ---------- Global ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #f4f6f8;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ---------- Main Container ---------- */
+.container {
+  width: 95%;
+  max-width: 550px;
+  margin: 20px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+/* ---------- Headings ---------- */
+h2 {
+  text-align: center;
+  margin-bottom: 15px;
+}
+
+/* ---------- Input Section ---------- */
+.input-box {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.input-box input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.input-box button {
+  padding: 10px;
+  background-color: #18a2b8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.input-box button:hover {
+  background-color: #148a9c;
+}
+
+/* ---------- Filter Buttons ---------- */
+.filters {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0;
+}
+
+.filters button {
+  flex: 1;
+  margin: 0 5px;
+  padding: 8px;
+  background-color: #18a2b8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.filters button:hover {
+  background-color: #148a9c;
+}
+
+/* ---------- Todo Item ---------- */
+.todo-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px;
+  margin-bottom: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.todo-item span {
+  flex: 1;
+}
+
+/* ---------- Done Task ---------- */
+.done {
+  text-decoration: line-through;
+  color: #d9534f;
+}
+
+/* ---------- Icons / Actions ---------- */
+.todo-item input[type="checkbox"] {
+  margin-right: 10px;
+}
+
+.delete {
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+/* ---------- Bottom Buttons ---------- */
+.bottom-buttons {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.danger {
+  flex: 1;
+  padding: 10px;
+  background-color: #d9534f;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.danger:hover {
+  background-color: #c9302c;
+}
+
+/* ---------- Mobile Friendly ---------- */
+@media (max-width: 480px) {
+  .filters {
+    flex-direction: column;
+  }
+
+  .filters button {
+    margin-bottom: 8px;
+  }
+
+  .bottom-buttons {
+    flex-direction: column;
+  }
+}
